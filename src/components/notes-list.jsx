@@ -15,7 +15,7 @@ export class NotesList extends React.Component{
                     return(
                         <div className={`list-group-item ${selected && selected.id === id ? 'active': ''}`} key={id} onClick={()=>{onSelect(note)}}>
                             <h3>{title}</h3>
-                            <p>{text}</p>
+                            {/* <p>{text}</p> */}
                         </div>
                     )
                 })
